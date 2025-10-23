@@ -1,13 +1,12 @@
 interface StudentInterface {
   id: number;
-  uuid?: string;
   firstName: string;
   lastName: string;
   middleName: string;
-  contacts?: string;
   groupId: number;
+  contacts?: string;
   isDeleted?: boolean;
-  isNew?: boolean;
-};
+  isCreating?: boolean;
+}
 
 export default StudentInterface;
